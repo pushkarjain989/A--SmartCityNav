@@ -1,0 +1,26 @@
+START
+
+1. Take the start node and goal node.
+2. Put the start node in OPEN and keep CLOSED empty.
+3. Set the cost of the start node to 0.
+
+4. Repeat until OPEN becomes empty:
+
+   a. Pick the node having the lowest f value.
+   b. Move that node from OPEN to CLOSED.
+
+   c. If the node is the goal:
+         Display the shortest path and total cost.
+         Stop.
+
+   d. Check all the neighbouring nodes.
+   e. Calculate the new cost for each neighbour.
+   f. If the new cost is smaller:
+         Update its cost and parent.
+         Add it to OPEN.
+
+   g. Display the OPEN and CLOSED lists.
+
+5. If the goal is not reached, display "Path not found".
+
+STOP
